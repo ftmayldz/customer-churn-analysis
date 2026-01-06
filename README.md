@@ -2,16 +2,16 @@
 Analyzing customer churn patterns in a telecom dataset with Python
 # Customer Churn Analysis
 
-This project explores customer churn patterns using a telecom dataset.
-
-# Objective
-To identify factors associated with customer churn.
+This project analyzes customer churn behavior using a real telecom dataset.
 
 # Tools
 - Python
 - Pandas
-- Matplotlib
+- Matplotlib / Seaborn
 
-# Status
-Exploratory Data Analysis (EDA)
+# Key Findings
+- Month-to-month contracts have higher churn rates
+- Longer tenure reduces churn probability
 
+# Goal
+To identify patterns that help reduce customer churn.
